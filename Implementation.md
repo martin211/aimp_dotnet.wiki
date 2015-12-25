@@ -22,33 +22,33 @@
 |                |                                 | RegisterExtension | IAimpCore.RegisterExtension |
 |                |                                 | RegisterService   | |
 |                |                                 | UnregisterExtension | IAimpCore.UnregisterExtension |
-|                | AIMPServiceAttrObjects |RegisterExtension||
-|                | IAIMPServiceConfig |FlushCache||
-|                | IAIMPServiceShutdown |Restart||
-|                | |Shutdown||
-|                | IAIMPServiceVersionInfo |FormatInfo||
-|                | |GetBuildDate| |
-|                | |GetBuildState| |
-|                | |GetBuildNumber| |
-|                | |GetVersionID| |
-| apiDecoders.h  | IAIMPAudioDecoder |GetFileInfo| |
-|                | |GetStreamInfo| |
-|                | |IsSeekable| |
-|                | |GetAvailableData| |
-|                | |GetSize| |
-|                | |GetPosition| |
-|                | |SetPosition| |
-|                | |Read| |
-|                | IAIMPExtensionAudioDecoder |CreateDecoder| |
-|                | IAIMPExtensionAudioDecoderOld |CreateDecoder| |
-|                | IAIMPServiceAudioDecoders |CreateDecoderForStream| |
-|                | |CreateDecoderForFileURI| |
-| apiFileManager.h | IAIMPFileInfo |Assign| |
-|                | |Clone| |
-|                | IAIMPVirtualFile |CreateStream| |
-|                | |GetFileInfo| |
-|                | |IsExists| |
-|                | |IsInSameStream| |
+|                | IAIMPServiceAttrObjects         | CreateObject        | |
+|                | IAIMPServiceConfig              | FlushCache          | |
+|                | IAIMPServiceShutdown            | Restart||
+|                |                                 | Shutdown||
+|                | IAIMPServiceVersionInfo         | FormatInfo||
+|                |                                 | GetBuildDate| |
+|                |                                 | GetBuildState| |
+|                |                                 | GetBuildNumber| |
+|                |                                 | GetVersionID| |
+| apiDecoders.h  | IAIMPAudioDecoder               | GetFileInfo| |
+|                |                                 | GetStreamInfo| |
+|                |                                 | IsSeekable| |
+|                |                                 | GetAvailableData| |
+|                |                                 | GetSize| |
+|                |                                 | GetPosition| |
+|                |                                 | SetPosition| |
+|                |                                 | Read| |
+|                | IAIMPExtensionAudioDecoder      | CreateDecoder| |
+|                | IAIMPExtensionAudioDecoderOld   | CreateDecoder| |
+|                | IAIMPServiceAudioDecoders       | CreateDecoderForStream| |
+|                |                                 | CreateDecoderForFileURI| |
+| apiFileManager.h | IAIMPFileInfo                 | Assign| |
+|                  |                               | Clone| |
+|                  | IAIMPVirtualFile              | CreateStream| |
+|                  |                               | GetFileInfo| |
+|                  |                               | IsExists| |
+|                  |                               | IsInSameStream| |
 |                | |Synchronize| |
 |                | IAIMPExtensionFileExpander |Expand| |
 |                | IAIMPExtensionFileFormat |GetDescription| |
