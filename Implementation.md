@@ -101,8 +101,5 @@
 |                | | SetName | |
 |                | | GetBandValue | |
 |                | | SetBandValue | |
-
-|                | | SetBandValue | |
-|                | | SetBandValue | |
-|                | | SetBandValue | |
-|                | | SetBandValue | |
+|                | IAIMPPlaybackQueueItem   | SetBandValue | |
+|                | IAIMPExtensionPlayerHook | OnCheckURL| IAimpExtensionPlayerHook.OnCheckURL |
