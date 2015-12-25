@@ -1,27 +1,27 @@
-| File           | Interface                 | Methotd     | New implementation |
-| -------------- |---------------------------| ------------| ------------------ |
-| apiActions.h   | IAIMPAction               |             | |
-|                | IAIMPActionEvent          | OnExecute   | - |
-|                | IAIMPServiceActionManager | GetByID     | - |
-|                |                           | MakeHotkey  |-|
-| apiAlbumArt.h  | IAIMPExtensionAlbumArtCatalog|     GetIcon        | |
-|                |           |GetName | - |
-|                |  |Show | - |
-|                | IAIMPExtensionAlbumArtCatalog2 | Show2 |  |
-|                |  |Get| - |
-|                |  |GetCategory| - |
-|                | IAIMPExtensionAlbumArtProvider2 |Get2| - |
-|                | IAIMPServiceAlbumArt|Get| AimpAlbumArtManager.GetImage |
-|                | |Get2| AimpAlbumArtManager.GetImage |
-|                | |Cancel| AimpAlbumArtManager.Cancel|
-|                | IAIMPServiceAlbumArtCache |Flush| |
-|                | |Flush2| |
-|                | |FlushAll| |
-|apiCore.h       |IAIMPCore|CreateObject|Not supported|
-|                | |GetPath|IAimpCore.GetPath|
-|                | |RegisterExtension||
-|                | |RegisterService||
-|                | |UnregisterExtension||
+| File           | Interface                    | Methotd     | New implementation |
+| -------------- |----------------------------- | ------------| ------------------ |
+| apiActions.h   | IAIMPAction                  |             | |
+|                | IAIMPActionEvent             | OnExecute   | - |
+|                | IAIMPServiceActionManager    | GetByID     | - |
+|                |                              | MakeHotkey  |-|
+| apiAlbumArt.h  | IAIMPExtensionAlbumArtCatalog| GetIcon     | IAimpExtensionAlbumArtCatalog.GetIcon |
+|                |                              | GetName     | IAimpExtensionAlbumArtCatalog.GetName |
+|                |                              | Show        | IAimpExtensionAlbumArtCatalog.Show |
+|                | IAIMPExtensionAlbumArtCatalog2  | Show2      | IAimpExtensionAlbumArtCatalog.Show |
+|                | IAIMPExtensionAlbumArtProvider  | Get        | IAimpExtensionAlbumArtProvider.Get |
+|                |                                 | GetCategory| IAimpExtensionAlbumArtProvider.GetCategory |
+|                | IAIMPExtensionAlbumArtProvider2 | Get2       | IAimpExtensionAlbumArtProvider.Get |
+|                | IAIMPServiceAlbumArt            | Get        | AimpAlbumArtManager.GetImage |
+|                |                                 | Get2       | AimpAlbumArtManager.GetImage |
+|                |                                 | Cancel     | AimpAlbumArtManager.Cancel   |
+|                | IAIMPServiceAlbumArtCache       | Flush      | |
+|                |                                 | Flush2     | |
+|                |                                 | FlushAll   | |
+|apiCore.h       | IAIMPCore                       | CreateObject | Not supported|
+|                |                                 | GetPath      | IAimpCore.GetPath|
+|                |                                 | RegisterExtension | IAimpCore.RegisterExtension |
+|                |                                 | RegisterService   | |
+|                |                                 | UnregisterExtension | IAimpCore.UnregisterExtension |
 |                | AIMPServiceAttrObjects |RegisterExtension||
 |                | IAIMPServiceConfig |FlushCache||
 |                | IAIMPServiceShutdown |Restart||
