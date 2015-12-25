@@ -101,3 +101,8 @@
 |                | | SetName | |
 |                | | GetBandValue | |
 |                | | SetBandValue | |
+
+|                | | SetBandValue | |
+|                | | SetBandValue | |
+|                | | SetBandValue | |
+|                | | SetBandValue | |
