@@ -75,3 +75,29 @@
 |                | |ExtractFileParentName| |
 |                | |ExtractFilePath| |
 |                | |IsURL| |
+| apiInternet.h  | IAIMPHTTPClientEvents2 | OnAcceptHeaders | |
+|                | IAIMPServiceConnectionSettings |  | |
+|                | IAIMPServiceHTTPClient | Get | |
+|                |                        | Post | |
+|                |                        | Cancel | |
+|                | IAIMPServiceHTTPClient2 | Post | |
+|                |                         | Cancel| |
+| apiMenu.h      | IAIMPMenuItem           | DeleteChildren | |
+|                | IAIMPServiceMenuManager | GetBuiltIn | IAimpMenuManager.GetBuiltIn |
+|                |                         | GetByID    | IAimpMenuManager.GetById    |
+| apiMessages.h  | IAIMPMessageHook        | CoreMessage | |
+|                | IAIMPServiceMessageDispatcher | Send | |
+|                |                               | Register| |
+|                |                               | Hook| |
+|                |                               | Unhook| |
+| apiMUI.h       | IAIMPServiceMUI | GetName     | IAimpMUIManager.GetName |
+|                |                 | GetValue    | IAimpMUIManager.GetValue |
+|                |                 | GetValuePart | IAimpMUIManager.GetValuePart |
+| apiObjects.h   | | | NOT SUPPORTED |
+| apiOptions.h   | IAIMPOptionsDialogFrame | | IAimpOptionsDialogFrame |
+|                | IAIMPOptionsDialogFrameKeyboardHelper | | IAimpOptionsDialogFrame |
+|                | IAIMPServiceOptionsDialog | | IAimpServiceOptionsDialog |
+| apiPlayer.h    | IAIMPEqualizerPreset | GetName |  |
+|                | | SetName | |
+|                | | GetBandValue | |
+|                | | SetBandValue | |
